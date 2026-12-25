@@ -1,0 +1,1 @@
+<img src="resources/image.png" alt="Application preview image" width="1200">
